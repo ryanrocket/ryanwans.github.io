@@ -39,5 +39,6 @@ permalink: /teaching/
     <li><a href="/images/ME1Solns.pdf" target="_blank">MA442 (Multivar. Real Analysis) Midterm Exam 1 Attempt</a></li>
     <li><a href="/images/slidingif.pdf" target="_blank">ECE60420 14-16 GHz Sliding-IF Receiver on 45nm CMOS</a></li>
     <li><a href="/images/LieAlgPaper.pdf" target="_blank">MA595L Cohomology of Lie Algebras and The Levi Decomposition</a></li>
+    <li><a href="/images/572homework.pdf" target="_blank">MA572 Algebraic Topology Homework Attempts</a></li>
 </ul>
 </blockquote>
